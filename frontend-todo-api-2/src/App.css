@@ -1,0 +1,120 @@
+/* App styles (variables removed) */
+
+/* App styles without CSS custom properties */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  background: grey;
+  display: flex;
+  justify-content: center;
+  padding:  70px;
+  color: rgb(65, 65, 211);
+  font-size: 25px;
+}
+
+.app {
+  background: #a7b5ba;
+  padding: 28px;
+  border-radius: 12px;
+  width: 640px;
+  box-shadow: 0 6px 20px rgba(16, 24, 40, 0.08);
+  
+}
+
+h1 {
+  margin: 0 0 18px 0;
+  font-size: 28px;
+}
+
+.todo-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  align-items: center;
+  
+}
+
+.todo-form input {
+  padding: 10px 12px;
+  border: 1px solid #e6e6e6;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+}
+
+.todo-form input::placeholder {
+  color: #6b7280;
+}
+
+.todo-form input[type="text"]:first-child {
+  flex: 1;
+}
+.todo-form input[type="text"]:nth-child(2) {
+  flex: 1;
+}
+
+.todo-form button {
+  background: #e11d48;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(225, 29, 72, 0.18);
+}
+
+.todo-form button:hover {
+  background: #0e6530;
+}
+
+.no-todos {
+  color: #6b7280;
+  padding: 12px 0;
+ 
+}
+
+.todo-desc {
+  color: rgb(88, 3, 32);
+   font-size: 20px;
+  margin: 4px 0 0 0;
+}
+
+.todo-edit input {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 6px;
+
+}
+
+
+/* Responsive: stack form and tighten layout on small screens */
+@media (max-width: 600px) {
+  .app {
+    width: calc(100% - 32px);
+    padding: 16px;
+    border-radius: 8px;
+  }
+
+  h1 { font-size: 20px; margin-bottom: 12px; }
+
+  .todo-form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .todo-form input[type="text"]:first-child,
+  .todo-form input[type="text"]:nth-child(2) {
+    flex: none;
+    width: 80%;
+  }
+
+  .todo-form button {
+    width: 60%;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .todo-desc { font-size: 0.95rem; }
+}
